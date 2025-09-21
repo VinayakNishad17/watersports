@@ -1,0 +1,98 @@
+[
+  {
+    "id": 0,
+    "title": "Jet Ski Ride",
+    "description": "Experience the thrill of speed on the Arabian Sea.\nRide solo or with a partner.\nPerfect for adventure seekers.\nEasy to learn for beginners.\nSafety gear included.\nGuided by trained professionals.\nGreat activity for beach lovers.\nQuick and exciting water sport.\nAvailable throughout the year.\nMemorable adrenaline rush guaranteed.",
+    "price": 1200,
+    "image": "/assets/jet-ski.jpg",
+    "details": "Jet Skiing at Nerul is an exhilarating water sport designed for thrill-seekers. Our experienced guides ensure your safety while you enjoy high-speed fun across the waves. Beginners can quickly learn, making it suitable for everyone."
+  },
+  {
+    "id": 1,
+    "title": "Parasailing",
+    "description": "Fly high above the sea with a parachute.\nSafe and thrilling adventure.\nGet a bird’s-eye view of Nerul beach.\nSingle and tandem rides available.\nPerfect for photography lovers.\nExperience gentle takeoff and landing.\nOperated by trained instructors.\nHeight adjustable based on comfort.\nAdventurous yet safe for families.\nFeel the wind and freedom above water.",
+    "price": 2000,
+    "image": "/assets/parasailing.jpg",
+    "details": "Parasailing gives you an unmatched bird’s-eye view of the Goan coastline. Soar high into the sky while being securely harnessed. It’s a blend of thrill and peace as you float above the ocean."
+  },
+  {
+    "id": 2,
+    "title": "Banana Boat Ride",
+    "description": "Fun group activity on an inflatable banana-shaped boat.\nHold tight as the boat speeds through the waves.\nPerfect for family and friends.\nSafe and enjoyable adventure.\nChallenging yet fun balancing act.\nGuided by professionals.\nLife jackets provided.\nGet ready to be tossed into the water.\nNon-swimmers can also enjoy safely.\nA must-try activity in Goa.",
+    "price": 800,
+    "image": "/assets/banana-boat.jpg",
+    "details": "The Banana Boat Ride is pure fun for groups. Hold tight as the speedboat pulls you across the waves. Expect laughter, splashes, and a few intentional flips into the sea."
+  },
+  {
+    "id": 3,
+    "title": "Grand Island Boat Trip",
+    "description": "A scenic boat trip to the famous Grand Island.\nPerfect for nature and sea lovers.\nSpot dolphins along the way.\nEnjoy fishing during the ride.\nSnorkeling opportunities available.\nPackaged with lunch options.\nGreat activity for families.\nPhotography-friendly locations.\nRelax and unwind with ocean views.\nA full-day adventure worth experiencing.",
+    "price": 2500,
+    "image": "/assets/grand-island.jpg",
+    "details": "The Grand Island trip includes dolphin spotting, fishing, and snorkeling opportunities. Enjoy a full-day excursion with stunning views, fun activities, and relaxation."
+  },
+  {
+    "id": 4,
+    "title": "Snorkeling",
+    "description": "Discover underwater life in Nerul.\nSafe and beginner-friendly.\nGuided by professional instructors.\nColorful coral reefs and fishes.\nEquipment provided.\nGreat for nature enthusiasts.\nSwimming skills recommended.\nCapture memories with underwater photography.\nShort and refreshing experience.\nA gateway to scuba diving adventures.",
+    "price": 1500,
+    "image": "/assets/snorkeling.jpg",
+    "details": "Snorkeling is perfect for those who want to explore marine life without deep diving. Our guides provide complete gear and ensure a safe, enjoyable underwater experience."
+  },
+  {
+    "id": 5,
+    "title": "Scuba Diving",
+    "description": "Dive deep into the Arabian Sea.\nProfessional instructors provided.\nTraining session included.\nExplore coral reefs and fish.\nUnderwater photography options.\nSafe and secure for beginners.\nCertified diving equipment.\nUnforgettable marine adventure.\n30–45 minutes dive time.\nIdeal for adventure seekers.",
+    "price": 3500,
+    "image": "/assets/scuba-diving.jpg",
+    "details": "Scuba Diving in Goa lets you explore the hidden world beneath the waves. Perfect for adventure lovers, it includes training, safety briefings, and a guided dive."
+  },
+  {
+    "id": 6,
+    "title": "Kayaking",
+    "description": "Paddle through calm Nerul waters.\nPeaceful and adventurous activity.\nIdeal for nature and bird lovers.\nSingle and double kayaks available.\nNo prior experience needed.\nLife jackets provided.\nPerfect for sunrise and sunset rides.\nSafe and family-friendly.\nEco-friendly water sport.\nGreat exercise and relaxation.",
+    "price": 1000,
+    "image": "/assets/kayaking.jpg",
+    "details": "Kayaking in Nerul offers both peace and adventure. Paddle your way through scenic waters while spotting birds and enjoying the calm surroundings."
+  },
+  {
+    "id": 7,
+    "title": "Speed Boat Ride",
+    "description": "High-speed fun on a motorboat.\nExperience sharp turns and splashes.\nPerfect for adrenaline seekers.\nGuided by experienced drivers.\nQuick but thrilling adventure.\nSuitable for groups and couples.\nSafety equipment included.\nNon-swimmers can also join.\nShort, fun-filled activity.\nFeel the rush of sea adventure.",
+    "price": 1200,
+    "image": "/assets/speed-boat.jpg",
+    "details": "Our Speed Boat rides are designed for thrill-seekers. Fast, fun, and full of splashes — an exciting way to enjoy Goa’s coastal waters."
+  },
+  {
+    "id": 8,
+    "title": "Bumper Ride",
+    "description": "Sit in an inflatable tube pulled by a speedboat.\nHold tight as you bounce on the waves.\nSuper fun group activity.\nGuaranteed laughter and excitement.\nLife jackets for safety.\nGuided by trained instructors.\nShort yet thrilling experience.\nSafe for beginners.\nPopular among youngsters.\nUnforgettable water adventure.",
+    "price": 900,
+    "image": "/assets/bumper-ride.jpg",
+    "details": "Bumper rides are a hilarious and fun water sport. Expect bouncing, splashing, and lots of laughter as the speedboat pulls your inflatable tube."
+  },
+  {
+    "id": 9,
+    "title": "Fishing Trip",
+    "description": "Peaceful boat ride for fishing.\nEnjoy catching local fish.\nGuided by experienced fishermen.\nRelaxing yet exciting activity.\nIdeal for families.\nEquipment provided.\nBest during early mornings.\nScenic sea views included.\nMemorable time with loved ones.\nPerfect blend of fun and relaxation.",
+    "price": 1800,
+    "image": "/assets/fishing.jpg",
+    "details": "Our fishing trips are designed for relaxation. Enjoy the calm sea while catching fish with the help of local guides. Great for family outings."
+  },
+  {
+    "id": 10,
+    "title": "Sunset Cruise",
+    "description": "Romantic evening boat ride.\nEnjoy Goa’s breathtaking sunset.\nLive music and snacks onboard.\nPerfect for couples and families.\nScenic view of Nerul waters.\nSafe and comfortable ride.\nPhotography-friendly experience.\nRelaxing and peaceful vibe.\nBest way to end the day.\nUnforgettable memories guaranteed.",
+    "price": 2200,
+    "image": "/assets/sunset-cruise.jpg",
+    "details": "The Sunset Cruise is the most romantic way to experience Nerul. Enjoy live music, food, and a mesmerizing sunset over the Arabian Sea."
+  },
+  {
+    "id": 11,
+    "title": "Stand-Up Paddleboarding",
+    "description": "Test your balance on a paddleboard.\nFun and adventurous sport.\nSafe for beginners.\nGuided by professional trainers.\nLife jackets provided.\nPeaceful yet challenging activity.\nGreat for fitness lovers.\nBest enjoyed during calm waters.\nFamily-friendly water sport.\nUnique beach experience.",
+    "price": 1300,
+    "image": "/assets/paddleboarding.jpg",
+    "details": "Stand-up paddleboarding is a mix of adventure and fitness. Enjoy paddling through calm waters while testing your balance and core strength."
+  }
+]
